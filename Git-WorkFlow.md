@@ -52,10 +52,7 @@ Since the git-flow does not have a provision for `bug-fix` branches we use the f
 
 Below is an example of a commit message:
 ```
-Merge local and remote schemas
+Implement user login and registration
 
-This commit merges both local and Github remote schema into one combine
-schema. with this, we can be able to access so much data from the
-underlying API with one single query. It also introduces new libraries 
-such as node-fetch, apollo-link, apollo-link-http
+This commit implements user authentication
 ```
